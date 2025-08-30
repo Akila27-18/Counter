@@ -1,12 +1,12 @@
 // src/App.js
-import React from "react";
-import MovieList from "./components/MovieList";
-import "./App.css"; // Import styles for the app
+import React from 'react';
+import EmployeeList from './components/EmployeeList';
+import './App.css'; // Import styles
 
 const App = () => {
   return (
     <div className="app">
-      <MovieList />
+      <EmployeeList />
     </div>
   );
 };
