@@ -1,13 +1,12 @@
 // src/App.js
 import React from "react";
-import TaskList from "./components/TaskList";
-import "./App.css"; // Add this line
+import WeatherDashboard from "./components/WeatherDashboard";
+import "./App.css"; // Import the styles (optional)
 
 const App = () => {
   return (
     <div className="app">
-      <h1>Task Manager</h1>
-      <TaskList />
+      <WeatherDashboard />
     </div>
   );
 };
