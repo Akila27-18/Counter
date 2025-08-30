@@ -1,12 +1,13 @@
+// src/App.js
 import React from "react";
-import ProductList from "./components/ProductList";
-import './App.css';
+import TaskList from "./components/TaskList";
+import "./App.css"; // Add this line
 
 const App = () => {
   return (
     <div className="app">
-      <h1>Product Listings</h1>
-      <ProductList />
+      <h1>Task Manager</h1>
+      <TaskList />
     </div>
   );
 };
