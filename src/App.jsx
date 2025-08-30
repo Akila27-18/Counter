@@ -1,12 +1,12 @@
 // src/App.js
 import React from "react";
-import WeatherDashboard from "./components/WeatherDashboard";
-import "./App.css"; // Import the styles (optional)
+import MovieList from "./components/MovieList";
+import "./App.css"; // Import styles for the app
 
 const App = () => {
   return (
     <div className="app">
-      <WeatherDashboard />
+      <MovieList />
     </div>
   );
 };
